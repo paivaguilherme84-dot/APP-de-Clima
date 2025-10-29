@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clima Go</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head> 
+<body>
+  <main class="container">
+    <h1>Clima Go</h1>
+
+    <div class="busca">
+      <input type="text" id="cidade" placeholder="Digite o nome da cidade (ex: São Paulo)" />
+      <button id="buscar">Buscar</button>
+    </div>
+
+    <div id="resultado" class="card" aria-live="polite">
+      <p class="placeholder">Digite uma cidade e clique em Buscar.</p>  
+    </div>
+
+    <footer>
+      <p>Feito por Guilherme Henrique Ribeiro de Paiva • <span id="ano"></span></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

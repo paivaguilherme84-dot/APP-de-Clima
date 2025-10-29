@@ -1,0 +1,79 @@
+:root{
+  --bg1: #74b9ff;
+  --bg2: #dfe6e9;
+  --card-bg: #ffffff;
+  --text: #111827;
+  --accent: #007bff;
+  --radius: 14px;
+}
+
+*{box-sizing:border-box}
+body,html{height:100%;margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--text)}
+.container{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:18px;
+  padding:24px;
+}
+
+h1{
+  margin:0;
+  font-weight:600;
+  letter-spacing:0.2px;
+}
+
+.busca{
+  display:flex;
+  gap:8px;
+  width:100%;
+  max-width:420px;
+}
+
+.busca input{
+  flex:1;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid rgba(0,0,0,0.08);
+  font-size:16px;
+  outline:none;
+}
+
+.busca button{
+  padding:12px 16px;
+  border-radius:10px;
+  border:none;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+  transition:transform .12s ease;
+}
+
+.busca button:active{transform:scale(.98)}
+
+.card{
+  margin-top:8px;
+  width:100%;
+  max-width:360px;
+  background:var(--card-bg);
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+  padding:18px;
+  text-align:center;
+}
+
+.card img{width:100px;height:100px;display:block;margin:8px auto}
+
+.placeholder{color:gray;margin:0}
+
+footer{margin-top:12px;color:rgba(0,0,0,0.6);font-size:14px}
+
+/* Responsividade */
+@media (max-width:480px){
+  .busca{flex-direction:column}
+  .busca button{width:100%}
+}
+  
